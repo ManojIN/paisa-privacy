@@ -1,7 +1,7 @@
 # Privacy Policy for Paisa
 
 **Effective date:** December 31, 2026
-**Contact:** [INSERT_CONTACT_EMAIL]
+**Contact:** 25manoj05@gmail.com
 
 Paisa (`in.paisa.ledger`) is an offline personal finance ledger for Android. This policy explains what information Paisa accesses on your device, how it is processed, and how you can control or delete it.
 
@@ -51,4 +51,4 @@ If Paisa's data handling changes in a future version, this policy will be update
 
 ## 6. Contact
 
-For privacy questions or support regarding Paisa, contact: **[INSERT_CONTACT_EMAIL]**.
+For privacy questions or support regarding Paisa, contact: **25manoj05@gmail.com**.
